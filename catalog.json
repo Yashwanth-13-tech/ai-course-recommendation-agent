@@ -1,0 +1,10 @@
+﻿[
+  {"id":"computer-basics","title":"Computer Basics","provides":"computer_basics","requires":[],"description":"Files, the command line and basic digital workflows."},
+  {"id":"python-fundamentals","title":"Python Fundamentals","provides":"python","requires":["computer_basics"],"description":"Variables, control flow, functions and small programs."},
+  {"id":"sql-fundamentals","title":"SQL Fundamentals","provides":"sql","requires":["computer_basics"],"description":"Query and join relational data."},
+  {"id":"statistics-basics","title":"Statistics Basics","provides":"statistics","requires":[],"description":"Descriptive statistics, probability and inference."},
+  {"id":"data-with-python","title":"Data Analysis with Python","provides":"pandas","requires":["python"],"description":"Clean and explore tabular data with pandas."},
+  {"id":"data-visualization","title":"Data Visualization","provides":"visualization","requires":["pandas","statistics"],"description":"Communicate findings using charts and statistical context."},
+  {"id":"machine-learning","title":"Machine Learning Foundations","provides":"machine_learning","requires":["pandas","statistics"],"description":"Train and evaluate introductory predictive models."},
+  {"id":"python-web","title":"Python Web Applications","provides":"web_apps","requires":["python"],"description":"Build and test a small web application."}
+]

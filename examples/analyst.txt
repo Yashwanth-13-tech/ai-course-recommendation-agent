@@ -1,0 +1,32 @@
+﻿Mode: offline
+Background: Business student using spreadsheets
+Goal: Become a data analyst and build dashboards
+Recognized known skills: none
+Unrecognized skills (not assumed): Excel
+Target skills: sql, visualization
+Target rationale: Offline keyword match against the stated goal.
+
+1. Computer Basics [computer-basics]
+   Learn: computer_basics - Files, the command line and basic digital workflows.
+   Prerequisites: none
+   Why: prerequisite for SQL Fundamentals, Python Fundamentals
+2. SQL Fundamentals [sql-fundamentals]
+   Learn: sql - Query and join relational data.
+   Prerequisites: computer_basics
+   Why: directly supports target sql
+3. Python Fundamentals [python-fundamentals]
+   Learn: python - Variables, control flow, functions and small programs.
+   Prerequisites: computer_basics
+   Why: prerequisite for Data Analysis with Python
+4. Data Analysis with Python [data-with-python]
+   Learn: pandas - Clean and explore tabular data with pandas.
+   Prerequisites: python
+   Why: prerequisite for Data Visualization
+5. Statistics Basics [statistics-basics]
+   Learn: statistics - Descriptive statistics, probability and inference.
+   Prerequisites: none
+   Why: prerequisite for Data Visualization
+6. Data Visualization [data-visualization]
+   Learn: visualization - Communicate findings using charts and statistical context.
+   Prerequisites: pandas, statistics
+   Why: directly supports target visualization

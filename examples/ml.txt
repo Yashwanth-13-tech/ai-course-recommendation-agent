@@ -1,0 +1,15 @@
+﻿Mode: offline
+Background: Physics graduate
+Goal: Learn machine learning for prediction
+Recognized known skills: python, statistics
+Target skills: machine_learning
+Target rationale: Offline keyword match against the stated goal.
+
+1. Data Analysis with Python [data-with-python]
+   Learn: pandas - Clean and explore tabular data with pandas.
+   Prerequisites: python
+   Why: prerequisite for Machine Learning Foundations
+2. Machine Learning Foundations [machine-learning]
+   Learn: machine_learning - Train and evaluate introductory predictive models.
+   Prerequisites: pandas, statistics
+   Why: directly supports target machine_learning

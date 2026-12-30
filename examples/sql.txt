@@ -1,0 +1,11 @@
+﻿Mode: offline
+Background: Operations analyst
+Goal: Learn SQL for reporting
+Recognized known skills: computer_basics
+Target skills: sql
+Target rationale: Offline keyword match against the stated goal.
+
+1. SQL Fundamentals [sql-fundamentals]
+   Learn: sql - Query and join relational data.
+   Prerequisites: computer_basics
+   Why: directly supports target sql

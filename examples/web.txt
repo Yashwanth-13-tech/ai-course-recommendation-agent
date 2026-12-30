@@ -1,0 +1,11 @@
+﻿Mode: offline
+Background: Programmer building scripts
+Goal: Build a web application
+Recognized known skills: python
+Target skills: web_apps
+Target rationale: Offline keyword match against the stated goal.
+
+1. Python Web Applications [python-web]
+   Learn: web_apps - Build and test a small web application.
+   Prerequisites: python
+   Why: directly supports target web_apps
